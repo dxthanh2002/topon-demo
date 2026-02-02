@@ -1,0 +1,53 @@
+PODS:
+  - FBAudienceNetwork (6.21.0)
+  - Flutter (1.0.0)
+  - Google-Mobile-Ads-SDK (12.12.0):
+    - GoogleUserMessagingPlatform (>= 1.1)
+  - GoogleUserMessagingPlatform (3.1.0)
+  - secmtp_sdk (1.0.8):
+    - Flutter
+    - TPNAdmobSDKAdapter (= 6.4.93.1)
+    - TPNFacebookSDKAdapter (= 6.4.93.1)
+    - TPNiOS (= 6.4.93)
+  - TPNAdmobSDKAdapter (6.4.93.1):
+    - Google-Mobile-Ads-SDK (= 12.12.0)
+    - TPNiOS (= 6.4.93)
+  - TPNFacebookSDKAdapter (6.4.93.1):
+    - FBAudienceNetwork (= 6.21.0)
+    - TPNiOS (= 6.4.93)
+  - TPNiOS (6.4.93):
+    - TPNiOS/TPNSDK (= 6.4.93)
+  - TPNiOS/TPNSDK (6.4.93)
+
+DEPENDENCIES:
+  - Flutter (from `Flutter`)
+  - secmtp_sdk (from `.symlinks/plugins/secmtp_sdk/ios`)
+
+SPEC REPOS:
+  trunk:
+    - FBAudienceNetwork
+    - Google-Mobile-Ads-SDK
+    - GoogleUserMessagingPlatform
+    - TPNAdmobSDKAdapter
+    - TPNFacebookSDKAdapter
+    - TPNiOS
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  secmtp_sdk:
+    :path: ".symlinks/plugins/secmtp_sdk/ios"
+
+SPEC CHECKSUMS:
+  FBAudienceNetwork: f4ab9e073ab98c884dbdb5ffe7c861272b380bc2
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  Google-Mobile-Ads-SDK: 4dde70a8c18d96b14f9548759b8cec6ecb0bc3e6
+  GoogleUserMessagingPlatform: befe603da6501006420c206222acd449bba45a9c
+  secmtp_sdk: 19c629e8a6794ac502f5660f56a0b7c7fb8f66b2
+  TPNAdmobSDKAdapter: 1fbc79f47a928b14a2d754d303ba90b24232eace
+  TPNFacebookSDKAdapter: 48715e16331fdd3306721b09b5e483f5ea572507
+  TPNiOS: 1c5f1a4a449e1e6483dffd3d6fef44dd41aa33e9
+
+PODFILE CHECKSUM: f19aaf607cb7477bcfaf98d2dd6c2d1f2ce62c0d
+
+COCOAPODS: 1.16.2
